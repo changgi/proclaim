@@ -9,3 +9,5 @@ scripts/__pycache__/
 shots1920/
 snapshots/
 reports/
+.probe*.mjs
+.srv.log
