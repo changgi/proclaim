@@ -1,0 +1,14 @@
+{
+  "name": "Proclaim",
+  "short_name": "Proclaim",
+  "description": "사전정보공표 대장을 여덟 신호로 판정해 공표 주기·갱신·담당·내용·매체·경로·검색어·비공개 근거의 빈 자리를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f7",
+  "theme_color": "#26365e",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
